@@ -12,8 +12,8 @@
     modal_backdrop: false,
     preview_label_style: (fg: "#f38ba8"),
     preview_metadata_group_style: (fg: "#ffd1db", modifiers: "Bold"),
-    highlighted_item_style: (fg: "#18000f", bg: "#ffd1db", modifiers: "Bold"),
-    current_item_style: (fg: "#f38ba8", modifiers: "Bold"),
+    highlighted_item_style: (fg: "#18000f", bg: "#f38ba8", modifiers: "Bold"),
+    current_item_style: (fg: "#18000f", bg: "#ffd1db", modifiers: "Bold"),
     borders_style: (fg: "#ffd1db"),
     highlight_border_style: (fg: "#ffd1db"),
 	symbols: (

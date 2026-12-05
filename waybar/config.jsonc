@@ -8,8 +8,8 @@
         "cpu",
 		    "temperature",
         "custom/memory", 
-        "disk"
-        // "network#speed"
+        "disk",
+        "network#speed",
     ],
     "modules-center": [
         "clock"

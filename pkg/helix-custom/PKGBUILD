@@ -1,6 +1,6 @@
 pkgname=helix-custom
 _pkgname=helix
-pkgver=20260929.023219
+pkgver=20261112.070715
 pkgrel=1
 pkgdesc="A text editor written in rust"
 url="https://helix-editor.com"
@@ -14,7 +14,7 @@ conflicts=('helix')
 options=(!lto)
 
 source=("${_pkgname}.tar.gz::${_git}/archive/refs/heads/custom.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('8fe051a0eb436cf37f1277a3b2ac9153e467cf990608673af542bf3bbbde74b0')
 
 _bin="hx"
 _lib_path="/usr/lib/${_pkgname}"

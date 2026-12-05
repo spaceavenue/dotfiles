@@ -1,6 +1,6 @@
 _pkgname=coreutils
 pkgname=uutils-$_pkgname-custom
-pkgver=0.12.0
+pkgver=0.13.0
 pkgrel=1
 pkgdesc='Cross-platform Rust rewrite of the GNU coreutils - drop-in replacement'
 
@@ -16,7 +16,7 @@ provides=('coreutils')
 conflicts=('coreutils')
 
 source=(${pkgname}-${pkgver}.tar.gz::${_url}/archive/refs/tags/${pkgver}.tar.gz)
-b2sums=('bdb49cfe10b216522b8cb6b5ef7b85427d2b24cb923a7dcd137f024eda062a073796e62e03df0353c45398c856b46737cba77a82ab5784678ed86da0a4faa8d7')
+b2sums=('959351de11660734e75a5039fcb4c0dad6629a1a05662efdaa7d15200da33ceb13043ffffaffefeee745172a7832564dabc38ff308d612ec47b2062a9e8d1aff')
 
 export RUSTONIG_DYNAMIC_LIBONIG=1
 

@@ -32,7 +32,8 @@ end
 funcsave ponder
 
 function cleanse
-    doas rm -fdr /var/tmp/makepkg/* 2>/dev/null
+    rm -fdr "/home/sanya/.cache/makepkg/sources/*.tar.*"
+    rm -fdr "/home/sanya/.cache/makepkg/builds/*"
     doas pacman -Scc
 end
 funcsave cleanse

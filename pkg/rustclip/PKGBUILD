@@ -1,5 +1,5 @@
 pkgname=rustclip
-pkgver=r10.29c9931
+pkgver=r13.4897f7f
 pkgrel=1
 pkgdesc="Tiny, minimal utility for interacting with the Wayland clipboard"
 arch=('x86_64' 'aarch64')
@@ -29,6 +29,6 @@ package() {
   cd "$pkgname"
   local utils=(wl-copy wl-paste wl-watch)
   for util in "${utils[@]}"; do
-    install -Dm 755 "target/x86_64-unknown-linux-musl/release/"$util "$pkgdir/usr/bin/$util"
+    install -Dm 755 "target/x86_64-unknown-linux-gnu/release/"$util "$pkgdir/usr/bin/$util"
   done
 }

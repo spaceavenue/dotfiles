@@ -31,7 +31,6 @@ window-rule {
 
 window-rule {
     match app-id="firefox-nightly"
-    force-render 60
 }
 
 // Open discord and signal in "chat" workspace only

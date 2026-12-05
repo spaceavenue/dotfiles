@@ -4,11 +4,6 @@ newver = "$XDG_DATA_HOME/nvchecker/newver.json"
 
 # arch repackages
 
-[clang-gccless]
-source = "archpkg"
-archpkg = "clang"
-strip_release = true
-
 [obsidian-custom]
 source = "archpkg"
 archpkg = "obsidian"
@@ -47,26 +42,16 @@ source = "git"
 git = "https://github.com/spaceavenue/rustclip.git"
 use_commit = true
 
-[qoz]
-source = "git"
-git = "https://github.com/spaceavenue/qoz.git"
-use_commit = true
-
 [udiskrs]
 source = "git"
 git = "https://github.com/spaceavenue/udiskrs.git"
 use_commit = true
 
-# github projects (forked/patched when building)
-
-[imv-custom]
-source = "git"
-git = "https://git.sr.ht/~exec64/imv"
-prefix = "v"
-
 [helix-custom]
 source = "github"
-github = "helix-editor/helix"
+github = "spaceavenue/helix"
+
+# github projects (forked/patched when building)
 
 [ibm-plex-custom]
 source = "github"

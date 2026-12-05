@@ -1,24 +1,22 @@
 animations {
-    // Switching workspaces
   workspace-switch {
-    // duration-ms 300
-    // curve "ease-out-cubic"
     spring damping-ratio=0.80 stiffness=1000 epsilon=0.0001
   }  
-  /-horizontal-view-movement {
-    spring damping-ratio=0.8 stiffness=800 epsilon=0.0001
-  }
+
   horizontal-view-movement {
     duration-ms 150
     curve "ease-out-cubic"
   }
+
   window-movement { 
     duration-ms 150
     curve "ease-out-cubic"
   }
+
   window-open { off; }
+
   window-close { off; }
-  //Opening windows
+
   /-window-open {
     duration-ms 300
     curve "linear"
@@ -54,7 +52,7 @@ animations {
       }
     "
   }
-    // Closing windows
+
   /-window-close {
     duration-ms 150
     curve "linear"

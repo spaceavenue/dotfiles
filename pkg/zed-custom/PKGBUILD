@@ -1,5 +1,5 @@
 pkgname=zed-custom
-pkgver=1.28.1
+pkgver=1.30.2
 pkgrel=1
 pkgdesc="A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter (repackaged, nodejs/npm made optional)"
 arch=('x86_64')
@@ -18,7 +18,7 @@ provides=("zed=$pkgver")
 conflicts=('zed')
 
 source=("https://archive.archlinux.org/packages/z/zed/zed-${pkgver}-${pkgrel}-${arch}.pkg.tar.zst")
-sha256sums=('c074490b19f5ed759fdac94b364466e9de422b7c0e6ac7da3ca7a8d1e401e182')
+sha256sums=('314a299ab19270b943c620e6c403ba9ed515ba181a9cbbe9337a80c80ee1d7bd')
 
 options=(!strip !debug)
 

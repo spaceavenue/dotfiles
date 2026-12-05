@@ -1,6 +1,6 @@
 pkgname=niri-custom
 _pkgname=niri
-pkgver=26.04.r287.g589bc40
+pkgver=26.04.r346.g0e0d706
 pkgrel=1
 pkgdesc="Scrollable-tiling Wayland compositor"
 arch=(x86_64)

@@ -1,5 +1,5 @@
 pkgname=udiskrs
-pkgver=r16.4d40c29
+pkgver=r17.58f8d0f
 pkgrel=1
 pkgdesc="UDisks2 mount manager"
 arch=('x86_64' 'aarch64')

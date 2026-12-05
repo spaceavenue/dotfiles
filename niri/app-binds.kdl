@@ -31,7 +31,7 @@ binds {
   Mod+Shift+Semicolon	  	{ spawn "pick" "glyph"; }
   Mod+Alt+Shift+Semicolon   { spawn "pick" "glyph" "--wtype"; }
   
-  Mod+F4  { spawn "pow-menu.fish"; }	        // Power menu
+  Mod+F4  { spawn "pick" "power"; }	            // Power menu
   Mod+F5  { spawn "pick" "wall"; }              // Wallpaper selector
   Mod+F6  { spawn "pkill" "-USR1" "rustidle"; } // Toggle idle management
 

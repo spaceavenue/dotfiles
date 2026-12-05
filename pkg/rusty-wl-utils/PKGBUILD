@@ -1,5 +1,5 @@
 pkgname=rusty-wl-utils
-pkgver=r73.f7711ad
+pkgver=r83.912737f
 pkgrel=1
 pkgdesc="Tiny, minimal utilities for wayland"
 arch=('x86_64' 'aarch64')
@@ -25,6 +25,6 @@ package() {
   cd "$pkgname"
   local utils=(rustbg rustidle rustemp)
   for util in "${utils[@]}"; do
-    install -Dm 755 "target/x86_64-unknown-linux-musl/release/"$util "$pkgdir/usr/bin/$util"
+    install -Dm 755 "target/x86_64-unknown-linux-gnu/release/"$util "$pkgdir/usr/bin/$util"
   done
 }

@@ -1,3 +1,4 @@
 --theme="Theme"
 --italic-text=always
 --paging=never
+--style plain

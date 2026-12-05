@@ -1,7 +1,8 @@
 #!/usr/bin/env fish
 
 function ytm-album --wraps yt-dlp
-    yt-dlp -4 --format="ba[ext=m4a]"/ba \
+    yt-dlp -4 --js-runtime=quickjs --cookies-from-browser=firefox \
+        --format="ba[ext=m4a]"/ba \
         --extract-audio --audio-format m4a \
         --no-overwrites --embed-metadata \
         --embed-thumbnail --ppa "ThumbnailsConvertor:-lavfi crop=ih:ih" \
